@@ -4,6 +4,9 @@ const searchInput = document.querySelector("#destination-search");
 const searchItems = [...document.querySelectorAll("[data-search-item]")];
 const noResults = document.querySelector("[data-no-results]");
 const searchChips = [...document.querySelectorAll("[data-search-chip]")];
+const navDropdown = document.querySelector("[data-nav-dropdown]");
+const navToggle = document.querySelector("[data-nav-toggle]");
+const navMenu = document.querySelector("[data-nav-menu]");
 
 if (searchInput && searchItems.length) {
   const updateResults = () => {
@@ -31,4 +34,34 @@ if (searchInput && searchItems.length) {
     });
   });
   updateResults();
+}
+
+if (navDropdown && navToggle && navMenu) {
+  const closeMenu = () => {
+    navDropdown.classList.remove("is-open");
+    navToggle.setAttribute("aria-expanded", "false");
+  };
+
+  const openMenu = () => {
+    navDropdown.classList.add("is-open");
+    navToggle.setAttribute("aria-expanded", "true");
+  };
+
+  navToggle.addEventListener("click", () => {
+    const isOpen = navDropdown.classList.contains("is-open");
+    if (isOpen) closeMenu();
+    else openMenu();
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!navDropdown.contains(event.target)) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeMenu();
+    }
+  });
 }

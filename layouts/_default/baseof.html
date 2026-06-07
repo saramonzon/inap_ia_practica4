@@ -16,8 +16,15 @@
         <a class="brand" href="/">Trip Notes</a>
         <nav class="site-nav" aria-label="Principal">
           <a href="/#search" class="{{ if .IsHome }}is-active{{ end }}">Buscar</a>
-          <a href="/destinations/rome/" class="{{ if eq .RelPermalink `/destinations/rome/` }}is-active{{ end }}">Roma</a>
-          <a href="/destinations/japan/" class="{{ if eq .RelPermalink `/destinations/japan/` }}is-active{{ end }}">Japon</a>
+          <div class="site-nav__dropdown" data-nav-dropdown>
+            <button class="site-nav__toggle {{ if or (eq .RelPermalink `/destinations/rome/`) (eq .RelPermalink `/destinations/japan/`) }}is-active{{ end }}" type="button" aria-expanded="false" aria-controls="destinations-menu" data-nav-toggle>
+              Destinos
+            </button>
+            <div class="site-nav__menu" id="destinations-menu" data-nav-menu>
+              <a href="/destinations/rome/" class="{{ if eq .RelPermalink `/destinations/rome/` }}is-active{{ end }}">Roma</a>
+              <a href="/destinations/japan/" class="{{ if eq .RelPermalink `/destinations/japan/` }}is-active{{ end }}">Japon</a>
+            </div>
+          </div>
         </nav>
       </div>
     </header>

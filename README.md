@@ -80,7 +80,7 @@ The project uses a local micromamba Hugo environment at:
 Run the local dev server from WSL:
 
 ```bash
-/home/smonzon/.local/bin/micromamba run -p "/mnt/c/Users/smonzon/OneDrive - Instituto de Salud Carlos III/Documentos/curso_ia_generativa/inap_ia_practica4-1/.micromamba/hugo" hugo server
+./bin/micromamba run -p ".micromamba/hugo" hugo server
 ```
 
 Open:
@@ -92,7 +92,7 @@ http://localhost:1313
 Build the production site locally:
 
 ```bash
-/home/smonzon/.local/bin/micromamba run -p "/mnt/c/Users/smonzon/OneDrive - Instituto de Salud Carlos III/Documentos/curso_ia_generativa/inap_ia_practica4-1/.micromamba/hugo" hugo --gc --minify
+./bin/micromamba run -p ".micromamba/hugo" hugo --gc --minify
 ```
 
 ## Deployment
@@ -296,13 +296,13 @@ powershell -ExecutionPolicy Bypass -File scripts\sync-source-data.ps1
 Build:
 
 ```bash
-/home/smonzon/.local/bin/micromamba run -p "/mnt/c/Users/smonzon/OneDrive - Instituto de Salud Carlos III/Documentos/curso_ia_generativa/inap_ia_practica4-1/.micromamba/hugo" hugo --gc --minify
+./bin/micromamba run -p ".micromamba/hugo" hugo --gc --minify
 ```
 
 Serve:
 
 ```bash
-/home/smonzon/.local/bin/micromamba run -p "/mnt/c/Users/smonzon/OneDrive - Instituto de Salud Carlos III/Documentos/curso_ia_generativa/inap_ia_practica4-1/.micromamba/hugo" hugo server
+./bin/micromamba run -p ".micromamba/hugo" hugo server
 ```
 
 ## Useful Commands
@@ -316,13 +316,13 @@ powershell -ExecutionPolicy Bypass -File scripts\sync-source-data.ps1
 Start local server:
 
 ```bash
-/home/smonzon/.local/bin/micromamba run -p "/mnt/c/Users/smonzon/OneDrive - Instituto de Salud Carlos III/Documentos/curso_ia_generativa/inap_ia_practica4-1/.micromamba/hugo" hugo server
+./bin/micromamba run -p ".micromamba/hugo" hugo server
 ```
 
 Create production build:
 
 ```bash
-/home/smonzon/.local/bin/micromamba run -p "/mnt/c/Users/smonzon/OneDrive - Instituto de Salud Carlos III/Documentos/curso_ia_generativa/inap_ia_practica4-1/.micromamba/hugo" hugo --gc --minify
+./bin/micromamba run -p ".micromamba/hugo" hugo --gc --minify
 ```
 
 Check git status:

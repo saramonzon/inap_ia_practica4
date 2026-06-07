@@ -1,0 +1,48 @@
+destinations:
+  - slug: rome
+    name: Roma
+    country: Italia
+    summary: Cuatro dias muy bien repartidos entre centro historico, Roma imperial, Vaticano y barrios con vida local.
+    best_for:
+      - Historia
+      - Gastronomia
+      - Escapada urbana
+    duration: 4 dias
+    status: Guia completa
+    accent: terracotta
+    image: /images/coliseo_exterior.jpg
+    cta_label: Ver guia de Roma
+    cta_href: "/destinations/rome/"
+    page_ready: true
+
+  - slug: japan
+    name: Japon
+    country: Asia
+    summary: Destino mas largo para combinar Tokio, Kioto, Nara y Osaka con trenes eficientes y muchisima variedad cultural.
+    best_for:
+      - Viaje largo
+      - Cultura
+      - Contraste urbano
+    duration: 12 dias
+    status: Guia completa
+    accent: gold
+    image: /images/mount_fuji_lake_kawaguchi.jpg
+    cta_label: Ver guia de Japon
+    cta_href: "/destinations/japan/"
+    page_ready: true
+
+  - slug: scotland
+    name: Escocia
+    country: Reino Unido
+    summary: Muy buena opcion para castillos, Edimburgo, Highlands y una ruta de paisaje fuerte sin perder base urbana.
+    best_for:
+      - Naturaleza
+      - Castillos
+      - Ruta corta
+    duration: 4 a 6 dias
+    status: Ideas abiertas
+    accent: sage
+    image: ""
+    cta_label: Ver ideas de Escocia
+    cta_href: "https://www.visitscotland.com/see-do/itineraries/"
+    page_ready: false

@@ -1,0 +1,98 @@
+[
+  {
+    "filename": "tokyo_shibuya_crossing.jpg",
+    "title": "Tokyo Shibuya Crossing",
+    "place": "Tokyo",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibuya_Crossing,_Tokyo,_Japan.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "tokyo_sensoji_temple.jpg",
+    "title": "Senso-ji Temple",
+    "place": "Tokyo",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sensoji%20Temple%20Tokyo.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "tokyo_meiji_jingu_torii.jpg",
+    "title": "Meiji Jingu torii gate",
+    "place": "Tokyo",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meiji-jingu%20torii.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "kyoto_fushimi_inari_torii.jpg",
+    "title": "Fushimi Inari torii gates",
+    "place": "Kyoto",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fushimi%20Inari%20Taisha%20Senbon%20Torii.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "kyoto_arashiyama_bamboo_grove.jpg",
+    "title": "Arashiyama bamboo grove",
+    "place": "Kyoto",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arashiyama%20Bamboo%20Grove%2C%20Kyoto%2C%20Japan.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "kyoto_kiyomizudera_temple.jpg",
+    "title": "Kiyomizu-dera temple",
+    "place": "Kyoto",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizu-dera%20in%20Kyoto-r.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "nara_todaiji_deer.jpg",
+    "title": "Nara deer and Todai-ji area",
+    "place": "Nara",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nara%20Park%20Deer%202.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "osaka_dotonbori_night.jpg",
+    "title": "Dotonbori at night",
+    "place": "Osaka",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dotonbori%2C%20Osaka%20at%20night.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "osaka_castle.jpg",
+    "title": "Osaka Castle",
+    "place": "Osaka",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Osaka%20Castle%2002bs3200.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "hiroshima_peace_memorial.jpg",
+    "title": "Hiroshima Peace Memorial",
+    "place": "Hiroshima",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Genbaku%20Dome04-r.JPG",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "miyajima_itsukushima_torii.jpg",
+    "title": "Itsukushima floating torii",
+    "place": "Miyajima",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Itsukushima%20Shrine%20Torii%20Gate%20%2813890463942%29.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  },
+  {
+    "filename": "mount_fuji_lake_kawaguchi.jpg",
+    "title": "Mount Fuji from Lake Kawaguchi",
+    "place": "Fuji Five Lakes",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Fuji%20from%20Lake%20Kawaguchi.jpg",
+    "credit": "Wikimedia Commons / original uploader",
+    "license": "Check source page"
+  }
+]

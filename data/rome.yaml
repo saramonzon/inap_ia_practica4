@@ -1,0 +1,173 @@
+destination: Roma
+country: Italia
+author: Sara Monzon Fernandez
+recommended_days: 4 dias completos / 4 noches
+hero_title: Roma para perderse bien
+hero_subtitle: Historia imperial, plazas barrocas, barrios con vida y un plan realista para cuatro dias.
+summary: Roma funciona muy bien como escapada cultural y gastronomica. En cuatro dias puedes combinar centro historico, Roma imperial, Vaticano y una ultima jornada mas relajada por Trastevere y Testaccio.
+trip_facts:
+  - label: Duracion ideal
+    value: 4 dias completos
+  - label: Tipo de viaje
+    value: Cultural, urbano y gastronomico
+  - label: Base recomendada
+    value: Monti, Prati, Campo de Fiori o Trastevere
+  - label: Ritmo
+    value: Mucho paseo a pie con apoyo puntual de metro y bus
+best_for:
+  - Historia y arquitectura
+  - Gastronomia romana
+  - Escapada urbana de ritmo caminable
+hero_image: /images/coliseo_exterior.jpg
+hero_image_alt: Vista exterior del Coliseo de Roma
+day_plan:
+  - day: Dia 1
+    title: Centro historico clasico
+    route: Piazza di Spagna -> Fontana di Trevi -> Panteon -> Piazza Navona -> Campo de Fiori -> Largo di Torre Argentina
+    description: Jornada ideal para entrar en Roma caminando, enlazando monumentos iconicos, plazas y terrazas.
+    highlights:
+      - Fontana di Trevi
+      - Panteon
+      - Piazza Navona
+      - Paseo final junto al Tiber
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Piazza%20di%20Spagna%2C%20Rome&destination=Campo%20de%27%20Fiori%2C%20Rome&waypoints=Trevi%20Fountain%2C%20Rome%7CPantheon%2C%20Rome%7CPiazza%20Navona%2C%20Rome&travelmode=walking
+  - day: Dia 2
+    title: Roma imperial y Monti
+    route: Coliseo -> Foro Romano -> Palatino -> Campidoglio -> Piazza Venezia -> Monti
+    description: El dia mas arqueologico del viaje, con una tarde mas tranquila en Monti para cenar.
+    highlights:
+      - Coliseo
+      - Foro Romano
+      - Palatino
+      - Barrio de Monti
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Colosseum%2C%20Rome&destination=Monti%2C%20Rome&waypoints=Roman%20Forum%2C%20Rome%7CPalatine%20Hill%2C%20Rome%7PCampidoglio%2C%20Rome%7CPiazza%20Venezia%2C%20Rome&travelmode=walking
+  - day: Dia 3
+    title: Vaticano, Castel Sant'Angelo y Prati
+    route: Museos Vaticanos -> Capilla Sixtina -> Basilica de San Pedro -> Castel Sant'Angelo -> Prati
+    description: Conviene empezar muy pronto para absorber el Vaticano y rematar con una cena comoda por Prati.
+    highlights:
+      - Museos Vaticanos
+      - Basilica de San Pedro
+      - Castel Sant'Angelo
+      - Barrio de Prati
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Vatican%20Museums&destination=Prati%2C%20Rome&waypoints=Sistine%20Chapel%7CSt.%20Peter%27s%20Basilica%7CCastel%20Sant%27Angelo&travelmode=walking
+  - day: Dia 4
+    title: Trastevere, gueto judio y Testaccio
+    route: Gueto judio -> Isola Tiberina -> Santa Maria in Trastevere -> Gianicolo -> Testaccio
+    description: Un cierre menos monumental y mas sabroso, pensado para pasear, comer bien y bajar el ritmo.
+    highlights:
+      - Gueto judio
+      - Isola Tiberina
+      - Trastevere
+      - Testaccio
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Jewish%20Ghetto%2C%20Rome&destination=Testaccio%2C%20Rome&waypoints=Isola%20Tiberina%7CBasilica%20of%20Santa%20Maria%20in%20Trastevere%7CGianicolo%2C%20Rome&travelmode=walking
+restaurants:
+  - name: Sant'Eustachio Caffe
+    area: Pantheon
+    moment: Desayuno
+    note: Cafe clasico romano para empezar el recorrido del centro.
+    map_url: https://www.google.com/maps/search/?api=1&query=Sant%27Eustachio+Caffe+Rome
+  - name: Forno Campo de' Fiori
+    area: Campo de Fiori
+    moment: Comida
+    note: Pizza bianca, bocados rapidos y ubicacion perfecta para seguir caminando.
+    map_url: https://www.google.com/maps/search/?api=1&query=Forno+Campo+de%27+Fiori+Rome
+  - name: Mimi e Coco
+    area: Navona
+    moment: Cena
+    note: Trattoria comoda para pasta y cocina romana clasica.
+    map_url: https://www.google.com/maps/search/?api=1&query=Mimi+e+Coco+Rome
+  - name: Trattoria Vecchia Roma
+    area: Esquilino / Monti
+    moment: Cena
+    note: Clasico para pasta romana despues del dia imperial.
+    map_url: https://www.google.com/maps/search/?api=1&query=Trattoria+Vecchia+Roma
+  - name: Pizzarium Bonci
+    area: Vaticano / Prati
+    moment: Comida
+    note: Pizza al taglio muy conocida; merece la pena si encaja con la cola.
+    map_url: https://www.google.com/maps/search/?api=1&query=Pizzarium+Bonci+Rome
+  - name: Da Enzo al 29
+    area: Trastevere
+    moment: Cena
+    note: Muy popular para una ultima noche potente en Roma.
+    map_url: https://www.google.com/maps/search/?api=1&query=Da+Enzo+al+29+Rome
+hotels:
+  - name: Hotel Smeraldo
+    area: Campo de Fiori
+    note: Muy centrico y practico para moverse andando por el centro historico.
+    url: https://www.smeraldoroma.com/
+  - name: Hotel Colosseum
+    area: Monti
+    note: Buena base para Coliseo, Foro y cenas por Monti.
+    url: https://www.hotelcolosseum.com/
+  - name: The RomeHello
+    area: Termini / Opera
+    note: Opcion moderna con buena relacion calidad-precio y habitaciones privadas.
+    url: https://www.theromehello.com/
+  - name: Hotel Canada BW Premier Collection
+    area: Termini / Castro Pretorio
+    note: Comodo para transporte y conexiones.
+    url: https://www.bestwestern.com/
+  - name: Hotel Ripa Roma
+    area: Trastevere / Testaccio
+    note: Buena base si quieres priorizar barrios con vida local.
+    url: https://www.hotelriparoma.com/
+  - name: Hotel Damaso
+    area: Campo de Fiori / Navona
+    note: Ubicacion excelente; conviene revisar precio segun fechas.
+    url: https://www.hoteldamaso.it/
+free_tours:
+  - name: GuruWalk Roma
+    type: Centro historico, Roma imperial y Trastevere
+    note: Suele ofrecer muchas variantes y horarios.
+    url: https://www.guruwalk.com/rome
+  - name: Free Walking Tour Rome
+    type: Centro, Spanish Steps, Villa Borghese y otras rutas
+    note: Buena opcion para introducir el viaje el primer dia.
+    url: https://freewalkingtour.com/rome/
+  - name: Civitatis Roma
+    type: Free tour en espanol y visitas guiadas
+    note: Util si quieres una opcion en espanol desde el principio.
+    url: https://www.civitatis.com/es/roma/
+gallery:
+  - src: /images/coliseo_exterior.jpg
+    alt: Vista exterior del Coliseo de Roma
+    title: Coliseo
+  - src: /images/fontana_di_trevi.jpg
+    alt: Fontana di Trevi en Roma
+    title: Fontana di Trevi
+  - src: /images/panteon_exterior.jpg
+    alt: Fachada exterior del Panteon de Roma
+    title: Panteon
+  - src: /images/piazza_navona.jpg
+    alt: Vista de Piazza Navona en Roma
+    title: Piazza Navona
+  - src: /images/foro_romano.jpg
+    alt: Ruinas arqueologicas del Foro Romano
+    title: Foro Romano
+  - src: /images/palatino.jpg
+    alt: Ruinas del Monte Palatino en Roma
+    title: Monte Palatino
+  - src: /images/barrio_monti.jpg
+    alt: Calle del barrio de Monti en Roma
+    title: Monti
+  - src: /images/museos_vaticanos.jpg
+    alt: Escalera de los Museos Vaticanos
+    title: Museos Vaticanos
+  - src: /images/castel_sant_angelo.jpg
+    alt: Castel Sant'Angelo junto al rio Tiber
+    title: Castel Sant'Angelo
+  - src: /images/trastevere.jpg
+    alt: Calle del barrio de Trastevere en Roma
+    title: Trastevere
+  - src: /images/gueto_judio_roma.jpg
+    alt: Calle del gueto judio de Roma
+    title: Gueto judio
+  - src: /images/isola_tiberina.jpg
+    alt: Isola Tiberina en el rio Tiber
+    title: Isola Tiberina
+travel_tips:
+  - Reserva Coliseo y Vaticano con antelacion si viajas en temporada alta.
+  - Usa el primer dia para orientarte y no concentrar todas las entradas de pago al principio.
+  - Lleva calzado comodo: el mejor plan de Roma sigue siendo caminar mucho.

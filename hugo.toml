@@ -1,0 +1,8 @@
+baseURL = "https://example.org/"
+locale = "es-es"
+title = "Rumbo a Roma"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  author = "Sara Monzon Fernandez"
+  subtitle = "Guia rapida para preparar un viaje inolvidable"

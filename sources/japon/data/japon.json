@@ -1,0 +1,480 @@
+{
+  "destination": "Japan",
+  "recommended_days": 12,
+  "optimal_trip_type": "First trip to Japan: Tokyo, Kyoto, Osaka, Nara, Hiroshima and Miyajima",
+  "best_time": {
+    "spring": "Late March to early April is popular for sakura, but more expensive and crowded.",
+    "autumn": "Late October to November is usually a very good balance for weather, foliage and sightseeing.",
+    "avoid_if_possible": "Golden Week, peak summer heat/humidity and typhoon-prone late summer dates if flexibility is available."
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Llegada a Tokio: Shinjuku suave",
+      "city": "Tokyo",
+      "summary": "Llegada, paseo corto por Shinjuku, miradores y cena en izakaya.",
+      "places": [
+        "Shinjuku Station",
+        "Tokyo Metropolitan Government Building",
+        "Omoide Yokocho",
+        "Golden Gai"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Shinjuku%20Station%2C%20Tokyo&destination=Golden%20Gai%2C%20Tokyo&waypoints=Tokyo%20Metropolitan%20Government%20Building%7COmoide%20Yokocho&travelmode=walking"
+    },
+    {
+      "day": 2,
+      "title": "Tokio clásico y moderno: Asakusa, Ueno, Akihabara",
+      "city": "Tokyo",
+      "summary": "Templo Senso-ji, paseo por Ueno y tarde de electrónica/anime en Akihabara.",
+      "places": [
+        "Senso-ji Temple",
+        "Nakamise-dori Street",
+        "Ueno Park",
+        "Akihabara"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Senso-ji%20Temple%2C%20Tokyo&destination=Akihabara%2C%20Tokyo&waypoints=Nakamise-dori%20Street%7CUeno%20Park&travelmode=transit"
+    },
+    {
+      "day": 3,
+      "title": "Harajuku, Meiji Jingu, Shibuya y Roppongi",
+      "city": "Tokyo",
+      "summary": "Santuario Meiji, Harajuku, cruce de Shibuya y mirador al atardecer.",
+      "places": [
+        "Meiji Jingu",
+        "Takeshita Street",
+        "Omotesando",
+        "Shibuya Crossing",
+        "Shibuya Sky"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Meiji%20Jingu%2C%20Tokyo&destination=Shibuya%20Sky%2C%20Tokyo&waypoints=Takeshita%20Street%7COmotesando%7CShibuya%20Crossing&travelmode=walking"
+    },
+    {
+      "day": 4,
+      "title": "Excursión a Kamakura o Nikko",
+      "city": "Tokyo day trip",
+      "summary": "Opción Kamakura para templos y costa; Nikko si prefieres santuarios más monumentales y naturaleza.",
+      "places": [
+        "Kamakura Station",
+        "Kotoku-in Great Buddha",
+        "Hasedera Temple",
+        "Tsurugaoka Hachimangu"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Kamakura%20Station&destination=Tsurugaoka%20Hachimangu&waypoints=Kotoku-in%20Great%20Buddha%7CHasedera%20Temple&travelmode=transit"
+    },
+    {
+      "day": 5,
+      "title": "Tokio → Kioto: Higashiyama y Gion",
+      "city": "Kyoto",
+      "summary": "Shinkansen a Kioto, tarde por Kiyomizu-dera, Ninenzaka, Sannenzaka y Gion.",
+      "places": [
+        "Kyoto Station",
+        "Kiyomizu-dera",
+        "Ninenzaka",
+        "Sannenzaka",
+        "Gion"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Kyoto%20Station&destination=Gion%2C%20Kyoto&waypoints=Kiyomizu-dera%7CNinenzaka%7CSannenzaka&travelmode=transit"
+    },
+    {
+      "day": 6,
+      "title": "Kioto este: Fushimi Inari, mercado Nishiki y Pontocho",
+      "city": "Kyoto",
+      "summary": "Fushimi Inari temprano, comida en Nishiki Market y tarde/noche en Pontocho.",
+      "places": [
+        "Fushimi Inari Taisha",
+        "Nishiki Market",
+        "Pontocho Alley",
+        "Kamo River"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Fushimi%20Inari%20Taisha%2C%20Kyoto&destination=Pontocho%20Alley%2C%20Kyoto&waypoints=Nishiki%20Market%7CKamo%20River&travelmode=transit"
+    },
+    {
+      "day": 7,
+      "title": "Arashiyama, Kinkaku-ji y norte de Kioto",
+      "city": "Kyoto",
+      "summary": "Bambú de Arashiyama a primera hora, Tenryu-ji y Kinkaku-ji.",
+      "places": [
+        "Arashiyama Bamboo Grove",
+        "Tenryu-ji",
+        "Togetsukyo Bridge",
+        "Kinkaku-ji"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Arashiyama%20Bamboo%20Grove%2C%20Kyoto&destination=Kinkaku-ji%2C%20Kyoto&waypoints=Tenryu-ji%7CTogetsukyo%20Bridge&travelmode=transit"
+    },
+    {
+      "day": 8,
+      "title": "Nara desde Kioto u Osaka",
+      "city": "Nara day trip",
+      "summary": "Excursión a Nara: ciervos, Todai-ji, Kasuga Taisha y parque.",
+      "places": [
+        "Nara Station",
+        "Nara Park",
+        "Todai-ji",
+        "Kasuga Taisha"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Nara%20Station&destination=Kasuga%20Taisha%2C%20Nara&waypoints=Nara%20Park%7CTodai-ji&travelmode=walking"
+    },
+    {
+      "day": 9,
+      "title": "Osaka: castillo, Shinsekai y Dotonbori",
+      "city": "Osaka",
+      "summary": "Traslado a Osaka, castillo por la mañana, Shinsekai y Dotonbori de noche.",
+      "places": [
+        "Osaka Castle",
+        "Shinsekai",
+        "Tsutenkaku",
+        "Dotonbori"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Osaka%20Castle&destination=Dotonbori%2C%20Osaka&waypoints=Shinsekai%7CTsutenkaku&travelmode=transit"
+    },
+    {
+      "day": 10,
+      "title": "Hiroshima y Miyajima",
+      "city": "Hiroshima / Miyajima",
+      "summary": "Parque de la Paz por la mañana y Miyajima por la tarde o noche.",
+      "places": [
+        "Hiroshima Peace Memorial Park",
+        "Atomic Bomb Dome",
+        "Miyajima Ferry Terminal",
+        "Itsukushima Shrine"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Hiroshima%20Peace%20Memorial%20Park&destination=Itsukushima%20Shrine%2C%20Miyajima&waypoints=Atomic%20Bomb%20Dome%7CMiyajima%20Ferry%20Terminal&travelmode=transit"
+    },
+    {
+      "day": 11,
+      "title": "Miyajima/Hiroshima → Osaka o Tokio",
+      "city": "Flexible",
+      "summary": "Mañana tranquila y regreso. Si vuelas desde Osaka, quédate en Kansai; si vuelas desde Tokio, tren de vuelta.",
+      "places": [
+        "Miyajima",
+        "Hiroshima Station",
+        "Shin-Osaka Station"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Miyajima&destination=Shin-Osaka%20Station&waypoints=Hiroshima%20Station&travelmode=transit"
+    },
+    {
+      "day": 12,
+      "title": "Últimas compras y vuelta",
+      "city": "Tokyo or Osaka",
+      "summary": "Día de margen para compras, logística y vuelo de vuelta.",
+      "places": [
+        "Tokyo Station",
+        "Ginza",
+        "Shinjuku"
+      ],
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Tokyo%20Station&destination=Shinjuku%2C%20Tokyo&waypoints=Ginza%2C%20Tokyo&travelmode=transit"
+    }
+  ],
+  "restaurants": {
+    "Tokyo": {
+      "breakfast": [
+        "Onigiri Bongo (rice balls; mejor ir pronto)",
+        "Tsukiji Outer Market (tamago, sushi, snacks)",
+        "Boul’ange Shibuya / cafeterías de Shibuya"
+      ],
+      "lunch": [
+        "Ichiran o Afuri para ramen fácil",
+        "Sushi Zanmai / kaiten sushi casual",
+        "Tonkatsu Maisen Aoyama"
+      ],
+      "dinner": [
+        "Omoide Yokocho para izakayas",
+        "Uobei Shibuya para sushi en cinta",
+        "Gonpachi Nishi-Azabu para izakaya turístico pero cómodo"
+      ]
+    },
+    "Kyoto": {
+      "breakfast": [
+        "Cafeterías cerca de Kyoto Station",
+        "Inoda Coffee",
+        "Smart Coffee"
+      ],
+      "lunch": [
+        "Nishiki Market para picoteo",
+        "Omen para udon",
+        "Menbaka Fire Ramen si quieres algo turístico/divertido"
+      ],
+      "dinner": [
+        "Pontocho Alley",
+        "Gion Tanto para okonomiyaki",
+        "Kichi Kichi Omurice si consigues reserva"
+      ]
+    },
+    "Osaka": {
+      "breakfast": [
+        "Cafeterías de Namba/Umeda",
+        "Granknot Coffee",
+        "Brooklyn Roasting Company Kitahama"
+      ],
+      "lunch": [
+        "Dotonbori: takoyaki y okonomiyaki",
+        "Kuromon Ichiba Market",
+        "Mizuno para okonomiyaki"
+      ],
+      "dinner": [
+        "Shinsekai para kushikatsu",
+        "Dotonbori",
+        "Umeda food halls"
+      ]
+    },
+    "Hiroshima": {
+      "breakfast": [
+        "Cafeterías cerca de Hiroshima Station",
+        "Hotel breakfast si sales temprano a Miyajima"
+      ],
+      "lunch": [
+        "Okonomimura para okonomiyaki de Hiroshima",
+        "Restaurantes cerca del Peace Memorial Park"
+      ],
+      "dinner": [
+        "Hassei para okonomiyaki",
+        "Zona Hondori",
+        "Cena sencilla cerca de la estación si vuelves tarde"
+      ]
+    }
+  },
+  "hotels_under_200_eur_candidates": [
+    {
+      "name": "Sotetsu Fresa Inn Tokyo-Kyobashi",
+      "city": "Tokyo",
+      "area": "Tokyo Station / Ginza",
+      "note": "Práctico para moverse en tren y enlazar con shinkansen.",
+      "budget_note": "Suele entrar en presupuesto fuera de picos; validar fechas."
+    },
+    {
+      "name": "Tokyu Stay Shinjuku",
+      "city": "Tokyo",
+      "area": "Shinjuku",
+      "note": "Muy buena base urbana; algunas habitaciones tienen lavadora.",
+      "budget_note": "Puede subir en temporada alta."
+    },
+    {
+      "name": "JR-East Hotel Mets Shibuya",
+      "city": "Tokyo",
+      "area": "Shibuya",
+      "note": "Ubicación muy cómoda si quieres zona animada.",
+      "budget_note": "A veces supera 200 €, revisar con antelación."
+    },
+    {
+      "name": "Hotel Resol Kyoto Kawaramachi Sanjo",
+      "city": "Kyoto",
+      "area": "Centro / Sanjo",
+      "note": "Buena base para Gion, Pontocho y transporte.",
+      "budget_note": "Buena opción calidad/precio en muchas fechas."
+    },
+    {
+      "name": "Sotetsu Fresa Inn Kyoto-Shijokarasuma",
+      "city": "Kyoto",
+      "area": "Shijo / Karasuma",
+      "note": "Zona cómoda para moverse y comer.",
+      "budget_note": "Normalmente razonable fuera de sakura y otoño fuerte."
+    },
+    {
+      "name": "Hotel M's Plus Shijo Omiya",
+      "city": "Kyoto",
+      "area": "Shijo Omiya",
+      "note": "Más económico, bien comunicado.",
+      "budget_note": "Muy interesante para ajustar presupuesto."
+    },
+    {
+      "name": "Sotetsu Grand Fresa Osaka-Namba",
+      "city": "Osaka",
+      "area": "Namba / Dotonbori",
+      "note": "Muy buena ubicación para cenar y salir andando.",
+      "budget_note": "Suele ser competitivo."
+    },
+    {
+      "name": "Hotel The Flag Shinsaibashi",
+      "city": "Osaka",
+      "area": "Shinsaibashi",
+      "note": "Moderno y muy bien ubicado.",
+      "budget_note": "Puede rozar/superar 200 € según fechas."
+    },
+    {
+      "name": "Daiwa Roynet Hotel Hiroshima",
+      "city": "Hiroshima",
+      "area": "Peace Memorial Park",
+      "note": "Buena base para Hiroshima centro.",
+      "budget_note": "Suele ser más fácil encontrar <200 € que en Tokio/Kioto."
+    },
+    {
+      "name": "Miyajima Coral Hotel",
+      "city": "Miyajima/Hiroshima",
+      "area": "Miyajimaguchi",
+      "note": "Útil si quieres dormir cerca del ferry sin pagar ryokan caro.",
+      "budget_note": "Alternativa económica para visitar Miyajima."
+    }
+  ],
+  "free_tours": [
+    {
+      "name": "Tokyo Localized Free Walking Tours",
+      "url": "https://www.tokyolocalized.com/",
+      "city": "Tokyo",
+      "note": "Free walking tours y tours de pago en distintas zonas de Tokio."
+    },
+    {
+      "name": "Kyoto Free Walking Tour",
+      "url": "https://kyotofreewalkingtour.com/",
+      "city": "Kyoto",
+      "note": "Rutas a pie por Kioto, normalmente en inglés."
+    },
+    {
+      "name": "Osaka Free Walking Tour",
+      "url": "https://www.osakalocalized.com/",
+      "city": "Osaka",
+      "note": "Tours por Osaka, especialmente Namba/Dotonbori."
+    },
+    {
+      "name": "GuruWalk Japan",
+      "url": "https://www.guruwalk.com/japan",
+      "city": "Varias ciudades",
+      "note": "Agregador con tours por propinas; revisar idioma y disponibilidad."
+    },
+    {
+      "name": "Civitatis Japón",
+      "url": "https://www.civitatis.com/es/japon/",
+      "city": "Varias ciudades",
+      "note": "Buena opción si quieres visitas guiadas en español, aunque no siempre son free tours."
+    }
+  ],
+  "images": [
+    {
+      "filename": "tokyo_shibuya_crossing.jpg",
+      "title": "Tokyo Shibuya Crossing",
+      "place": "Tokyo",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shibuya_Crossing,_Tokyo,_Japan.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "tokyo_sensoji_temple.jpg",
+      "title": "Senso-ji Temple",
+      "place": "Tokyo",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sensoji%20Temple%20Tokyo.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "tokyo_meiji_jingu_torii.jpg",
+      "title": "Meiji Jingu torii gate",
+      "place": "Tokyo",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meiji-jingu%20torii.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "kyoto_fushimi_inari_torii.jpg",
+      "title": "Fushimi Inari torii gates",
+      "place": "Kyoto",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fushimi%20Inari%20Taisha%20Senbon%20Torii.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "kyoto_arashiyama_bamboo_grove.jpg",
+      "title": "Arashiyama bamboo grove",
+      "place": "Kyoto",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arashiyama%20Bamboo%20Grove%2C%20Kyoto%2C%20Japan.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "kyoto_kiyomizudera_temple.jpg",
+      "title": "Kiyomizu-dera temple",
+      "place": "Kyoto",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizu-dera%20in%20Kyoto-r.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "nara_todaiji_deer.jpg",
+      "title": "Nara deer and Todai-ji area",
+      "place": "Nara",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nara%20Park%20Deer%202.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "osaka_dotonbori_night.jpg",
+      "title": "Dotonbori at night",
+      "place": "Osaka",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dotonbori%2C%20Osaka%20at%20night.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "osaka_castle.jpg",
+      "title": "Osaka Castle",
+      "place": "Osaka",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Osaka%20Castle%2002bs3200.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "hiroshima_peace_memorial.jpg",
+      "title": "Hiroshima Peace Memorial",
+      "place": "Hiroshima",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Genbaku%20Dome04-r.JPG",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "miyajima_itsukushima_torii.jpg",
+      "title": "Itsukushima floating torii",
+      "place": "Miyajima",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Itsukushima%20Shrine%20Torii%20Gate%20%2813890463942%29.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    },
+    {
+      "filename": "mount_fuji_lake_kawaguchi.jpg",
+      "title": "Mount Fuji from Lake Kawaguchi",
+      "place": "Fuji Five Lakes",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Fuji%20from%20Lake%20Kawaguchi.jpg",
+      "credit": "Wikimedia Commons / original uploader",
+      "license": "Check source page"
+    }
+  ],
+  "references": [
+    {
+      "title": "JNTO official Japan travel guide",
+      "url": "https://www.japan.travel/en/",
+      "note": "Official national tourism guide."
+    },
+    {
+      "title": "JNTO 2026 cherry blossom forecast",
+      "url": "https://www.japan.travel/en/see-and-do/cherry-blossom-forecast/",
+      "note": "Sakura timing overview."
+    },
+    {
+      "title": "JAPAN RAIL PASS official prices",
+      "url": "https://japanrailpass.net/en/purchase/price/",
+      "note": "Official JR Pass price page."
+    },
+    {
+      "title": "GO TOKYO - Meiji Jingu",
+      "url": "https://www.gotokyo.org/en/spot/76/index.html",
+      "note": "Official Tokyo tourism page."
+    },
+    {
+      "title": "Meiji Jingu official visiting hours",
+      "url": "https://www.meijijingu.or.jp/en/visit/",
+      "note": "Official opening hours."
+    },
+    {
+      "title": "Osaka Castle - JNTO",
+      "url": "https://www.japan.travel/en/spot/1087/",
+      "note": "Official tourism info for Osaka Castle."
+    },
+    {
+      "title": "Dive Hiroshima official guide",
+      "url": "https://dive-hiroshima.com/en/",
+      "note": "Official Hiroshima tourism guide."
+    },
+    {
+      "title": "Aquanet Hiroshima Miyajima route",
+      "url": "https://www.aqua-net-h.co.jp/en/sightseeing/",
+      "note": "Direct boat from Peace Park to Miyajima."
+    }
+  ]
+}

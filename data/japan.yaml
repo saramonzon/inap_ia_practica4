@@ -1,0 +1,247 @@
+destination: Japon
+country: Asia
+author: Sara Monzon Fernandez
+recommended_days: 12 dias / 11 noches
+hero_title: Japon sin hacer maletas a la carrera
+hero_subtitle: Tokio, Kioto, Osaka, Nara, Hiroshima y Miyajima en una primera ruta intensa pero razonable.
+summary: Esta propuesta esta pensada para un primer viaje fuerte a Japon, combinando ciudades, templos, comida, tren bala y algo de naturaleza sin convertir todo el recorrido en pura logistica.
+trip_facts:
+  - label: Duracion ideal
+    value: 12 dias
+  - label: Ruta base
+    value: Tokio, Kioto, Osaka, Nara, Hiroshima y Miyajima
+  - label: Mejor epoca
+    value: Otono o primavera
+  - label: Transporte
+    value: Shinkansen, tren y metro
+best_for:
+  - Primer viaje largo por Japon
+  - Templos, ciudades y gastronomia
+  - Viajeros que quieren variedad cultural
+hero_image: /images/mount_fuji_lake_kawaguchi.jpg
+hero_image_alt: Monte Fuji visto desde el lago Kawaguchi
+day_plan:
+  - day: Dia 1
+    title: Llegada a Tokio y Shinjuku suave
+    route: Shinjuku Station -> Tokyo Metropolitan Government Building -> Omoide Yokocho -> Golden Gai
+    description: Primer aterrizaje tranquilo para adaptarte al ritmo, ver miradores y cenar en izakaya.
+    highlights:
+      - Shinjuku Station
+      - Tokyo Metropolitan Government Building
+      - Omoide Yokocho
+      - Golden Gai
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Shinjuku%20Station%2C%20Tokyo&destination=Golden%20Gai%2C%20Tokyo&waypoints=Tokyo%20Metropolitan%20Government%20Building%7COmoide%20Yokocho&travelmode=walking
+  - day: Dia 2
+    title: Tokio clasico y moderno
+    route: Senso-ji -> Nakamise-dori -> Ueno Park -> Akihabara
+    description: Asakusa para la parte mas tradicional y tarde en Akihabara para el contraste urbano.
+    highlights:
+      - Senso-ji Temple
+      - Nakamise-dori Street
+      - Ueno Park
+      - Akihabara
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Senso-ji%20Temple%2C%20Tokyo&destination=Akihabara%2C%20Tokyo&waypoints=Nakamise-dori%20Street%7CUeno%20Park&travelmode=transit
+  - day: Dia 3
+    title: Harajuku, Meiji Jingu y Shibuya
+    route: Meiji Jingu -> Takeshita Street -> Omotesando -> Shibuya Crossing -> Shibuya Sky
+    description: Santuario, calle comercial, paseo elegante y cierre panoramico en Shibuya.
+    highlights:
+      - Meiji Jingu
+      - Takeshita Street
+      - Omotesando
+      - Shibuya Crossing
+      - Shibuya Sky
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Meiji%20Jingu%2C%20Tokyo&destination=Shibuya%20Sky%2C%20Tokyo&waypoints=Takeshita%20Street%7COmotesando%7CShibuya%20Crossing&travelmode=walking
+  - day: Dia 4
+    title: Excursion a Kamakura
+    route: Kamakura Station -> Kotoku-in -> Hasedera -> Tsurugaoka Hachimangu
+    description: Dia de templos y costa muy util para respirar fuera del ritmo de Tokio.
+    highlights:
+      - Kamakura Station
+      - Kotoku-in Great Buddha
+      - Hasedera Temple
+      - Tsurugaoka Hachimangu
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Kamakura%20Station&destination=Tsurugaoka%20Hachimangu&waypoints=Kotoku-in%20Great%20Buddha%7CHasedera%20Temple&travelmode=transit
+  - day: Dia 5
+    title: Tokio a Kioto y tarde por Gion
+    route: Kyoto Station -> Kiyomizu-dera -> Ninenzaka -> Sannenzaka -> Gion
+    description: Traslado en shinkansen y primera tarde muy visual por Higashiyama.
+    highlights:
+      - Kyoto Station
+      - Kiyomizu-dera
+      - Ninenzaka
+      - Gion
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Kyoto%20Station&destination=Gion%2C%20Kyoto&waypoints=Kiyomizu-dera%7CNinenzaka%7CSannenzaka&travelmode=transit
+  - day: Dia 6
+    title: Fushimi Inari y Nishiki Market
+    route: Fushimi Inari Taisha -> Nishiki Market -> Pontocho Alley -> Kamo River
+    description: Templo temprano para evitar masas y una tarde mucho mas gastronomica.
+    highlights:
+      - Fushimi Inari Taisha
+      - Nishiki Market
+      - Pontocho Alley
+      - Kamo River
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Fushimi%20Inari%20Taisha%2C%20Kyoto&destination=Pontocho%20Alley%2C%20Kyoto&waypoints=Nishiki%20Market%7CKamo%20River&travelmode=transit
+  - day: Dia 7
+    title: Arashiyama y Kinkaku-ji
+    route: Arashiyama Bamboo Grove -> Tenryu-ji -> Togetsukyo Bridge -> Kinkaku-ji
+    description: Dia de paisaje, bambu y uno de los templos mas iconicos del viaje.
+    highlights:
+      - Arashiyama Bamboo Grove
+      - Tenryu-ji
+      - Togetsukyo Bridge
+      - Kinkaku-ji
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Arashiyama%20Bamboo%20Grove%2C%20Kyoto&destination=Kinkaku-ji%2C%20Kyoto&waypoints=Tenryu-ji%7CTogetsukyo%20Bridge&travelmode=transit
+  - day: Dia 8
+    title: Nara como excursion
+    route: Nara Station -> Nara Park -> Todai-ji -> Kasuga Taisha
+    description: Dia muy agradecido para combinar ciervos, parque y grandes templos.
+    highlights:
+      - Nara Station
+      - Nara Park
+      - Todai-ji
+      - Kasuga Taisha
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Nara%20Station&destination=Kasuga%20Taisha%2C%20Nara&waypoints=Nara%20Park%7CTodai-ji&travelmode=walking
+  - day: Dia 9
+    title: Osaka de castillo y noche
+    route: Osaka Castle -> Shinsekai -> Tsutenkaku -> Dotonbori
+    description: Cambio de tono hacia una ciudad mas callejera y muy enfocada a comer.
+    highlights:
+      - Osaka Castle
+      - Shinsekai
+      - Tsutenkaku
+      - Dotonbori
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Osaka%20Castle&destination=Dotonbori%2C%20Osaka&waypoints=Shinsekai%7CTsutenkaku&travelmode=transit
+  - day: Dia 10
+    title: Hiroshima y Miyajima
+    route: Hiroshima Peace Memorial Park -> Atomic Bomb Dome -> Miyajima Ferry Terminal -> Itsukushima Shrine
+    description: Dia potente por memoria historica y paisaje simbolico junto al mar.
+    highlights:
+      - Hiroshima Peace Memorial Park
+      - Atomic Bomb Dome
+      - Miyajima Ferry Terminal
+      - Itsukushima Shrine
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Hiroshima%20Peace%20Memorial%20Park&destination=Itsukushima%20Shrine%2C%20Miyajima&waypoints=Atomic%20Bomb%20Dome%7CMiyajima%20Ferry%20Terminal&travelmode=transit
+  - day: Dia 11
+    title: Regreso flexible
+    route: Miyajima -> Hiroshima Station -> Shin-Osaka Station
+    description: Dia de retorno con margen para decidir si cierras en Osaka o vuelves a Tokio.
+    highlights:
+      - Miyajima
+      - Hiroshima Station
+      - Shin-Osaka Station
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Miyajima&destination=Shin-Osaka%20Station&waypoints=Hiroshima%20Station&travelmode=transit
+  - day: Dia 12
+    title: Ultimas compras y vuelo
+    route: Tokyo Station -> Ginza -> Shinjuku
+    description: Ultimo dia de margen para compras, logistica y aeropuertos.
+    highlights:
+      - Tokyo Station
+      - Ginza
+      - Shinjuku
+    map_url: https://www.google.com/maps/dir/?api=1&origin=Tokyo%20Station&destination=Shinjuku%2C%20Tokyo&waypoints=Ginza%2C%20Tokyo&travelmode=transit
+restaurants:
+  - name: Onigiri Bongo
+    area: Tokyo
+    moment: Desayuno
+    note: Muy buena parada para empezar Tokio con algo facil y local.
+    map_url: https://www.google.com/maps/search/?api=1&query=Onigiri+Bongo+Tokyo
+  - name: Tsukiji Outer Market
+    area: Tokyo
+    moment: Comida
+    note: Bueno para tamago, sushi y picoteo variado sin una reserva formal.
+    map_url: https://www.google.com/maps/search/?api=1&query=Tsukiji+Outer+Market+Tokyo
+  - name: Uobei Shibuya
+    area: Tokyo
+    moment: Cena
+    note: Sushi rapido y comodo en una zona que seguramente acabes visitando.
+    map_url: https://www.google.com/maps/search/?api=1&query=Uobei+Shibuya
+  - name: Nishiki Market
+    area: Kyoto
+    moment: Comida
+    note: Mercado ideal para probar muchas cosas en una sola parada.
+    map_url: https://www.google.com/maps/search/?api=1&query=Nishiki+Market+Kyoto
+  - name: Gion Tanto
+    area: Kyoto
+    moment: Cena
+    note: Buen plan si quieres cerrar Kioto con okonomiyaki y ambiente de barrio.
+    map_url: https://www.google.com/maps/search/?api=1&query=Gion+Tanto+Kyoto
+  - name: Mizuno
+    area: Osaka
+    moment: Comida
+    note: Muy util para probar okonomiyaki en una ciudad que gira mucho alrededor de la comida.
+    map_url: https://www.google.com/maps/search/?api=1&query=Mizuno+Osaka
+  - name: Dotonbori
+    area: Osaka
+    moment: Cena
+    note: Zona mas practica para takoyaki, neones y una noche con energia.
+    map_url: https://www.google.com/maps/search/?api=1&query=Dotonbori+Osaka
+  - name: Okonomimura
+    area: Hiroshima
+    moment: Comida
+    note: Muy buena referencia para probar el estilo local de okonomiyaki.
+    map_url: https://www.google.com/maps/search/?api=1&query=Okonomimura+Hiroshima
+hotels:
+  - name: Sotetsu Fresa Inn Tokyo-Kyobashi
+    area: Tokyo Station / Ginza
+    note: Base practica para moverse por tren y enlazar con shinkansen.
+    url: https://sotetsu-hotels.com/en/fresa-inn/kyobashi/
+  - name: Tokyu Stay Shinjuku
+    area: Shinjuku
+    note: Muy buena base urbana; a veces con lavadora en la habitacion.
+    url: https://www.tokyustay.co.jp/e/hotel/SJ/
+  - name: Hotel Resol Kyoto Kawaramachi Sanjo
+    area: Kyoto centro
+    note: Muy util para Gion, Pontocho y transporte.
+    url: https://www.resol-hotel.jp/kyoto-k/
+  - name: Sotetsu Grand Fresa Osaka-Namba
+    area: Namba / Dotonbori
+    note: Muy buena ubicacion para comer y moverse andando.
+    url: https://sotetsu-hotels.com/en/grand-fresa/osaka-namba/
+  - name: Daiwa Roynet Hotel Hiroshima
+    area: Peace Memorial Park
+    note: Base solida para Hiroshima centro y excursion a Miyajima.
+    url: https://www.daiwaroynet.jp/en/hiroshima/
+free_tours:
+  - name: Tokyo Localized Free Walking Tours
+    type: Tokio
+    note: Buena entrada para contextualizar barrios grandes de la ciudad.
+    url: https://www.tokyolocalized.com/
+  - name: Kyoto Free Walking Tour
+    type: Kioto
+    note: Util si quieres una introduccion mas guiada en la ciudad de templos.
+    url: https://kyotofreewalkingtour.com/
+  - name: Osaka Free Walking Tour
+    type: Osaka
+    note: Ayuda a leer mejor Namba y Dotonbori si es tu primera vez.
+    url: https://www.osakalocalized.com/
+  - name: GuruWalk Japan
+    type: Varias ciudades
+    note: Agregador para comparar idioma, ruta y disponibilidad.
+    url: https://www.guruwalk.com/japan
+gallery:
+  - src: /images/mount_fuji_lake_kawaguchi.jpg
+    alt: Monte Fuji desde el lago Kawaguchi
+    title: Monte Fuji
+  - src: /images/kyoto_fushimi_inari_torii.jpg
+    alt: Torii de Fushimi Inari en Kioto
+    title: Fushimi Inari
+  - src: /images/osaka_castle.jpg
+    alt: Castillo de Osaka
+    title: Osaka Castle
+  - src: /images/tokyo_meiji_jingu_torii.jpg
+    alt: Torii del santuario Meiji Jingu
+    title: Meiji Jingu
+travel_tips:
+  - Revisa si el JR Pass compensa antes de comprarlo; ya no siempre sale rentable.
+  - Alterna dias muy cargados con tramos de barrio o mercado para no agotar el viaje.
+  - Reserva con margen los alojamientos de Tokio y Kioto si viajas en sakura u otono fuerte.
+references:
+  - title: JNTO official Japan travel guide
+    url: https://www.japan.travel/en/
+  - title: JAPAN RAIL PASS official prices
+    url: https://japanrailpass.net/en/purchase/price/
+  - title: GO TOKYO - Meiji Jingu
+    url: https://www.gotokyo.org/en/spot/76/index.html
+  - title: Dive Hiroshima official guide
+    url: https://dive-hiroshima.com/en/

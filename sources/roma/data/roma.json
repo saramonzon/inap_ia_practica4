@@ -1,0 +1,17 @@
+{
+  "destination": "Roma",
+  "country": "Italia",
+  "recommended_days": 4,
+  "summary": "Roma es un destino ideal para 4 días completos, combinando centro histórico, Roma imperial, Vaticano, Trastevere y Testaccio.",
+  "maps": {
+    "day_1": "https://www.google.com/maps/dir/?api=1&origin=Piazza%20di%20Spagna%2C%20Rome&destination=Campo%20de%27%20Fiori%2C%20Rome&waypoints=Trevi%20Fountain%2C%20Rome%7CPantheon%2C%20Rome%7CPiazza%20Navona%2C%20Rome&travelmode=walking",
+    "day_2": "https://www.google.com/maps/dir/?api=1&origin=Colosseum%2C%20Rome&destination=Monti%2C%20Rome&waypoints=Roman%20Forum%2C%20Rome%7CPalatine%20Hill%2C%20Rome%7PCampidoglio%2C%20Rome%7CPiazza%20Venezia%2C%20Rome&travelmode=walking",
+    "day_3": "https://www.google.com/maps/dir/?api=1&origin=Vatican%20Museums&destination=Prati%2C%20Rome&waypoints=Sistine%20Chapel%7CSt.%20Peter%27s%20Basilica%7CCastel%20Sant%27Angelo&travelmode=walking",
+    "day_4": "https://www.google.com/maps/dir/?api=1&origin=Jewish%20Ghetto%2C%20Rome&destination=Testaccio%2C%20Rome&waypoints=Isola%20Tiberina%7CBasilica%20of%20Santa%20Maria%20in%20Trastevere%7CGianicolo%2C%20Rome&travelmode=walking"
+  },
+  "free_tours": [
+    {"name": "GuruWalk Roma", "url": "https://www.guruwalk.com/rome"},
+    {"name": "Free Walking Tour Rome", "url": "https://freewalkingtour.com/rome/"},
+    {"name": "Civitatis Roma", "url": "https://www.civitatis.com/es/roma/"}
+  ]
+}

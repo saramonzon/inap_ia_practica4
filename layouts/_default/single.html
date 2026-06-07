@@ -1,0 +1,166 @@
+{{ define "main" }}
+{{ $key := .Params.data_key }}
+{{ $guide := index hugo.Data $key }}
+<main class="guide-shell">
+  <section class="hero hero--guide">
+    <div class="hero__content">
+      <p class="eyebrow">{{ $guide.country }}</p>
+      <h1>{{ $guide.hero_title }}</h1>
+      <p class="hero__subtitle">{{ $guide.hero_subtitle }}</p>
+      <p class="hero__summary">{{ $guide.summary }}</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#itinerary">Ver itinerario</a>
+        <a class="button button--secondary" href="#gallery">Ver galeria</a>
+      </div>
+    </div>
+    <div class="hero__image-wrap">
+      <img class="hero__image" src="{{ $guide.hero_image }}" alt="{{ $guide.hero_image_alt }}">
+      <div class="hero__badge">
+        <span>Autora</span>
+        <strong>{{ $guide.author }}</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts">
+    {{ range $guide.trip_facts }}
+    <article class="fact-card">
+      <span>{{ .label }}</span>
+      <strong>{{ .value }}</strong>
+    </article>
+    {{ end }}
+  </section>
+
+  <section class="intro">
+    <div class="section-heading">
+      <p class="eyebrow">Resumen del viaje</p>
+      <h2>{{ $guide.destination }} en formato practicable</h2>
+    </div>
+    <div class="intro__grid">
+      <div class="surface-card">
+        <h3>Ideal para</h3>
+        <ul class="bullet-list">
+          {{ range $guide.best_for }}
+          <li>{{ . }}</li>
+          {{ end }}
+        </ul>
+      </div>
+      <div class="surface-card">
+        <h3>Consejos practicos</h3>
+        <ul class="bullet-list">
+          {{ range $guide.travel_tips }}
+          <li>{{ . }}</li>
+          {{ end }}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="itinerary" class="section-block">
+    <div class="section-heading">
+      <p class="eyebrow">Itinerario</p>
+      <h2>Ruta sugerida dia a dia</h2>
+    </div>
+    <div class="card-grid card-grid--itinerary">
+      {{ range $guide.day_plan }}
+      <article class="info-card">
+        <span class="card-kicker">{{ .day }}</span>
+        <h3>{{ .title }}</h3>
+        <p class="route">{{ .route }}</p>
+        <p>{{ .description }}</p>
+        <ul class="bullet-list">
+          {{ range .highlights }}
+          <li>{{ . }}</li>
+          {{ end }}
+        </ul>
+        <a class="button button--map" href="{{ .map_url }}" target="_blank" rel="noreferrer">Abrir ruta en Google Maps</a>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-heading">
+      <p class="eyebrow">Comer bien</p>
+      <h2>Paradas para organizar el dia</h2>
+    </div>
+    <div class="card-grid">
+      {{ range $guide.restaurants }}
+      <article class="info-card info-card--compact">
+        <span class="card-kicker">{{ .moment }}</span>
+        <h3>{{ .name }}</h3>
+        <p class="meta-line">{{ .area }}</p>
+        <p>{{ .note }}</p>
+        <a class="button button--map" href="{{ .map_url }}" target="_blank" rel="noreferrer">Ver en Google Maps</a>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-heading">
+      <p class="eyebrow">Dormir</p>
+      <h2>Hoteles candidatos</h2>
+    </div>
+    <div class="card-grid">
+      {{ range $guide.hotels }}
+      <article class="info-card info-card--compact">
+        <span class="card-kicker">{{ .area }}</span>
+        <h3>{{ .name }}</h3>
+        <p>{{ .note }}</p>
+        <a class="button button--secondary" href="{{ .url }}" target="_blank" rel="noreferrer">Abrir hotel</a>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-heading">
+      <p class="eyebrow">Tours</p>
+      <h2>Free tours y recursos guiados</h2>
+    </div>
+    <div class="card-grid">
+      {{ range $guide.free_tours }}
+      <article class="info-card info-card--compact">
+        <span class="card-kicker">{{ .type }}</span>
+        <h3>{{ .name }}</h3>
+        <p>{{ .note }}</p>
+        <a class="button button--secondary" href="{{ .url }}" target="_blank" rel="noreferrer">Abrir recurso</a>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ with $guide.references }}
+  <section class="section-block">
+    <div class="section-heading">
+      <p class="eyebrow">Referencias</p>
+      <h2>Fuentes utiles</h2>
+    </div>
+    <div class="card-grid">
+      {{ range . }}
+      <article class="info-card info-card--compact">
+        <h3>{{ .title }}</h3>
+        <a class="button button--secondary" href="{{ .url }}" target="_blank" rel="noreferrer">Abrir fuente</a>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  <section id="gallery" class="section-block">
+    <div class="section-heading">
+      <p class="eyebrow">Galeria</p>
+      <h2>Imagenes del viaje</h2>
+    </div>
+    <div class="gallery-grid">
+      {{ range $guide.gallery }}
+      <figure class="gallery-card">
+        <img src="{{ .src }}" alt="{{ .alt }}">
+        <figcaption>{{ .title }}</figcaption>
+      </figure>
+      {{ end }}
+    </div>
+  </section>
+</main>
+{{ end }}

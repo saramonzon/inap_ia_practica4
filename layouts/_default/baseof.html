@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+    <meta name="description" content="Guia visual para preparar un viaje a Roma con itinerario, hoteles, restaurantes, tours y galeria.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/site.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="/">Trip Notes</a>
+        <nav class="site-nav" aria-label="Principal">
+          <a href="/#search" class="{{ if .IsHome }}is-active{{ end }}">Buscar</a>
+          <a href="/destinations/rome/" class="{{ if eq .RelPermalink `/destinations/rome/` }}is-active{{ end }}">Roma</a>
+          <a href="/destinations/japan/" class="{{ if eq .RelPermalink `/destinations/japan/` }}is-active{{ end }}">Japon</a>
+        </nav>
+      </div>
+    </header>
+    {{ block "main" . }}{{ end }}
+    <script src="/js/site.js" defer></script>
+  </body>
+</html>

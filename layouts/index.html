@@ -1,0 +1,82 @@
+{{ define "main" }}
+{{ $destinations := hugo.Data.planned_destinations.destinations }}
+<main class="home-shell">
+  <section id="search" class="search-stage">
+    <div class="search-stage__overlay"></div>
+    <div class="search-stage__content">
+      <p class="eyebrow">Planificador de viajes</p>
+      <h1>Busca el proximo destino y abre la guia sin tragarte una portada eterna.</h1>
+      <p class="search-stage__lead">La web ahora separa la busqueda del detalle. La home sirve para encontrar destinos, comparar ideas y entrar a la pagina concreta de cada viaje.</p>
+      <label class="search-box" for="destination-search">
+        <span class="search-box__label">Buscar destino</span>
+        <input id="destination-search" type="search" placeholder="Roma, Japon, Escocia, gastronomia, naturaleza..." autocomplete="off">
+      </label>
+      <div class="search-stage__chips">
+        <button class="chip" type="button" data-search-chip="Roma">Roma</button>
+        <button class="chip" type="button" data-search-chip="Japon">Japon</button>
+        <button class="chip" type="button" data-search-chip="Escocia">Escocia</button>
+        <button class="chip" type="button" data-search-chip="Gastronomia">Gastronomia</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="kpi-strip">
+    <article class="kpi-card">
+      <span>Destinos en la web</span>
+      <strong>{{ len $destinations }}</strong>
+    </article>
+    <article class="kpi-card">
+      <span>Guias completas</span>
+      <strong>2</strong>
+    </article>
+    <article class="kpi-card">
+      <span>En idea abierta</span>
+      <strong>1</strong>
+    </article>
+    <article class="kpi-card">
+      <span>Temas clave</span>
+      <strong>Historia, comida, naturaleza</strong>
+    </article>
+  </section>
+
+  <section class="search-results">
+    <div class="section-heading">
+      <p class="eyebrow">Destinos</p>
+      <h2>Encuentra la ruta que toca preparar</h2>
+      <p>Roma y Japon ya tienen pagina propia. Escocia se mantiene en fase de ideas para seguir comparando opciones.</p>
+    </div>
+    <div class="destination-results" data-search-results>
+      {{ range $destinations }}
+      <article
+        class="destination-result"
+        data-search-item
+        data-search-text="{{ lower .name }} {{ lower .country }} {{ lower .summary }} {{ lower (delimit .best_for ` `) }} {{ lower .status }}">
+        <div class="destination-result__media {{ if not .image }}destination-result__media--placeholder{{ end }}">
+          {{ if .image }}
+          <img src="{{ .image }}" alt="{{ .name }}">
+          {{ else }}
+          <span>{{ .name }}</span>
+          {{ end }}
+        </div>
+        <div class="destination-result__body">
+          <div class="destination-result__meta">
+            <span class="card-kicker">{{ .country }}</span>
+            <span class="status-pill">{{ .status }}</span>
+          </div>
+          <h3>{{ .name }}</h3>
+          <p>{{ .summary }}</p>
+          <ul class="tag-list">
+            <li>{{ .duration }}</li>
+            {{ range .best_for }}
+            <li>{{ . }}</li>
+            {{ end }}
+          </ul>
+          <a class="button {{ if .page_ready }}button--primary{{ else }}button--secondary{{ end }}" href="{{ .cta_href }}" {{ if not .page_ready }}target="_blank" rel="noreferrer"{{ end }}>{{ .cta_label }}</a>
+        </div>
+      </article>
+      {{ end }}
+    </div>
+    <p class="no-results" data-no-results hidden>No hay coincidencias con esa busqueda. Prueba con otro nombre o palabra clave.</p>
+  </section>
+</main>
+{{ end }}

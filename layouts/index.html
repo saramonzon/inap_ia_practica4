@@ -4,9 +4,9 @@
   <section id="search" class="search-stage">
     <div class="search-stage__overlay"></div>
     <div class="search-stage__content">
-      <p class="eyebrow">Planificador de viajes</p>
-      <h1>Busca el proximo destino y abre la guia sin tragarte una portada eterna.</h1>
-      <p class="search-stage__lead">La web ahora separa la busqueda del detalle. La home sirve para encontrar destinos, comparar ideas y entrar a la pagina concreta de cada viaje.</p>
+      <p class="eyebrow">Inspiracion de viaje</p>
+      <h1>Encuentra el destino que mejor encaja con tu proxima escapada.</h1>
+      <p class="search-stage__lead">Ideas claras, rutas bien pensadas, enlaces utiles y fotos para empezar a imaginar el viaje desde el primer vistazo.</p>
       <label class="search-box" for="destination-search">
         <span class="search-box__label">Buscar destino</span>
         <input id="destination-search" type="search" placeholder="Roma, Japon, Escocia, gastronomia, naturaleza..." autocomplete="off">
@@ -22,19 +22,19 @@
 
   <section class="kpi-strip">
     <article class="kpi-card">
-      <span>Destinos en la web</span>
+      <span>Destinos destacados</span>
       <strong>{{ len $destinations }}</strong>
     </article>
     <article class="kpi-card">
-      <span>Guias completas</span>
+      <span>Guias listas</span>
       <strong>2</strong>
     </article>
     <article class="kpi-card">
-      <span>En idea abierta</span>
+      <span>Proximas ideas</span>
       <strong>1</strong>
     </article>
     <article class="kpi-card">
-      <span>Temas clave</span>
+      <span>Lo que mas apetece</span>
       <strong>Historia, comida, naturaleza</strong>
     </article>
   </section>
@@ -42,8 +42,8 @@
   <section class="search-results">
     <div class="section-heading">
       <p class="eyebrow">Destinos</p>
-      <h2>Encuentra la ruta que toca preparar</h2>
-      <p>Roma y Japon ya tienen pagina propia. Escocia se mantiene en fase de ideas para seguir comparando opciones.</p>
+      <h2>Elige el viaje segun tu ritmo y tus ganas</h2>
+      <p>Desde escapadas urbanas llenas de historia hasta rutas mas largas para combinar ciudades, paisajes y buena mesa.</p>
     </div>
     <div class="destination-results" data-search-results>
       {{ range $destinations }}
@@ -76,7 +76,7 @@
       </article>
       {{ end }}
     </div>
-    <p class="no-results" data-no-results hidden>No hay coincidencias con esa busqueda. Prueba con otro nombre o palabra clave.</p>
+    <p class="no-results" data-no-results hidden>No aparece ninguna coincidencia. Prueba con otro destino o con una palabra como historia, gastronomia o naturaleza.</p>
   </section>
 </main>
 {{ end }}

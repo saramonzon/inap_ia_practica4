@@ -34,7 +34,7 @@
   <section class="intro">
     <div class="section-heading">
       <p class="eyebrow">Resumen del viaje</p>
-      <h2>{{ $guide.destination }} en formato practicable</h2>
+      <h2>{{ $guide.destination }} de un vistazo</h2>
     </div>
     <div class="intro__grid">
       <div class="surface-card">
@@ -82,7 +82,7 @@
   <section class="section-block">
     <div class="section-heading">
       <p class="eyebrow">Comer bien</p>
-      <h2>Paradas para organizar el dia</h2>
+      <h2>Paradas para comer con gusto</h2>
     </div>
     <div class="card-grid">
       {{ range $guide.restaurants }}
@@ -100,7 +100,7 @@
   <section class="section-block">
     <div class="section-heading">
       <p class="eyebrow">Dormir</p>
-      <h2>Hoteles candidatos</h2>
+      <h2>Hoteles para tener en el radar</h2>
     </div>
     <div class="card-grid">
       {{ range $guide.hotels }}
@@ -117,7 +117,7 @@
   <section class="section-block">
     <div class="section-heading">
       <p class="eyebrow">Tours</p>
-      <h2>Free tours y recursos guiados</h2>
+      <h2>Tours y visitas para orientarse mejor</h2>
     </div>
     <div class="card-grid">
       {{ range $guide.free_tours }}
@@ -135,7 +135,7 @@
   <section class="section-block">
     <div class="section-heading">
       <p class="eyebrow">Referencias</p>
-      <h2>Fuentes utiles</h2>
+      <h2>Enlaces para seguir preparando el viaje</h2>
     </div>
     <div class="card-grid">
       {{ range . }}
@@ -151,7 +151,7 @@
   <section id="gallery" class="section-block">
     <div class="section-heading">
       <p class="eyebrow">Galeria</p>
-      <h2>Imagenes del viaje</h2>
+      <h2>Imagenes para entrar en ambiente</h2>
     </div>
     <div class="gallery-grid">
       {{ range $guide.gallery }}
